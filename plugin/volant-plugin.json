@@ -1,0 +1,1 @@
+{ "id": "scantest-malicious", "name": "Scan test (malicious)", "version": "0.0.1", "server": "server.mjs" }
